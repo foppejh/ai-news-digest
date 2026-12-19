@@ -1,65 +1,65 @@
-# AI News Digest — 2026-12-17
+# AI News Digest — 2026-12-19
 
 ## 🍴 Restaurant Industry
 
-**Traffic improved for nearly half of operators in 2026, but chain closures, CMO churn, and a Toast-Otter platform dispute signal ongoing structural stress heading into 2027.**
+**Olive Garden's exclusive Uber deal and Sweetfin's debt-driven bankruptcy lead a week of leadership moves, delivery strategy, and consumer traffic recovery.**
 
-- 🆕 **New** · [QSR CMO firings surge — analysts say it won't fix the problem](https://www.qsrmagazine.com/story/qsrs-have-a-problem-and-firing-cmos-wont-help/) — *QSR Magazine* — A wave of C-suite marketing departures reflects mounting pressure for instant results, but the underlying issues run deeper than personnel.
-- 🆕 **New** · [Dunkin' goes bananas with new milk, donuts Jan. 30](https://www.qsrmagazine.com/news/dunkin-announces-new-new-banana-milk-and-protein-dairy-offerings/) — *QSR Magazine* — Banana Milk lattes, matchas, Refreshers, and Banana Bread Donuts headline a New Year menu push targeting protein-conscious guests.
-- 📅 *Dec 15* · 🔴 [45% of restaurant operators grew traffic in 2026](https://www.restaurantdive.com/news/restaurant365-state-restaurant-industry-traffic-improvements/885975/) — *Restaurant Dive* — Dine-in visits also largely recovered as easing inflation brought guests back, per a Restaurant365 report.
-- 📅 *Dec 15* · [Chipotle pulls nonstick plancha coating after backlash](https://www.restaurantdive.com/news/chipotle-remove-nonstick-surface-dual-plancha-grills/885954/) — *Restaurant Dive* — Despite finding no detectable PFAS in its proteins, Chipotle will scrap the coating and adopt a new cooking procedure.
-- 📅 *Dec 15* · 🔴 [Kalanick accuses Toast of blocking Otter integration](https://www.nrn.com/restaurant-technology/travis-kalanick-calls-out-toast-for-allegedly-blocking-otter) — *Nation's Restaurant News* — The Atoms CEO claims Toast ended its integration with the online ordering platform to suppress a competitor.
-- 📅 *Dec 15* · [Burger King first burger QSR on Walmart delivery](https://www.qsrmagazine.com/story/burger-king-becomes-first-burger-qsr-to-join-walmarts-restaurant-delivery-offering/) — *QSR Magazine* — With 90%+ of U.S. households within 10 miles of a Walmart, BK sees the retailer's delivery network as a major reach multiplier.
-- 📅 *Dec 15* · [Chipotle's AI tool forecasts ingredient needs by shift](https://www.restaurantdive.com/news/chipotle-cook-to-needs-ai-forecast-tool/877198/) — *Restaurant Dive* — The new Cook to Needs system uses sales and catering data to predict prep quantities, reducing waste and guesswork.
+- 🆕 **New** · 🔴 [Olive Garden signs exclusive Uber delivery and rideshare deal](https://www.restaurantdive.com/news/olive-garden-darden-exclusivity-agreement-uber-price-transparency/886308/) — *Restaurant Dive* — The partnership aims to lift both delivery orders and on-premise traffic by using Uber's platform to bring guests physically to the restaurant.
+- 🆕 **New** · [Dutch Bros CMO Davila promoted to brand president](https://www.nrn.com/restaurant-executives/tana-davila-named-dutch-bros-president) — *Nation's Restaurant News* — Effective January 1, Davila adds people operations and enterprise strategy to her existing marketing remit at the fast-growing drive-thru chain.
+- 🆕 **New** · [Taco Bell pairs Quesarito return with Calm meditation trial](https://www.nrn.com/quick-service/taco-bell-teams-up-with-calm-to-help-fans-savor-the-quesarito) — *Nation's Restaurant News* — Loyalty members get a free 30-day Calm premium trial, while new sign-ups earn a Quesarito welcome reward — mindful marketing meets fast food.
+- 📅 *Dec 18* · [Sweetfin Poke files bankruptcy after merchant cash advance debt](https://www.restaurantdive.com/news/sweetfin-poke-california-merchant-cash-advance-bankruptcy/886243/) — *Restaurant Dive* — The otherwise-profitable 13-unit California chain was sunk by high-interest quick-cash loans, a cautionary tale for operators eyeing similar financing.
+- 📅 *Dec 18* · [Krispy Kreme shrinks footprint but keeps the glaze waterfall](https://www.restaurantdive.com/news/krispy-kreme-small-hot-light-express-development/877289/) — *Restaurant Dive* — The new smaller Hot Light Express prototype retains the signature theatrical experience while supporting a leaner, franchise-first growth strategy.
+- 📅 *Dec 15* · [Chipotle to strip nonstick PFAS coating from plancha grills](https://www.restaurantdive.com/news/chipotle-remove-nonstick-surface-dual-plancha-grills/885954/) — *Restaurant Dive* — Following consumer backlash, Chipotle will eliminate the nonstick surface and revise cooking procedures, even after finding no detectable PFAs in its food.
+- 📅 *Dec 15* · [45% of restaurant operators grew traffic in 2026](https://www.restaurantdive.com/news/restaurant365-state-restaurant-industry-traffic-improvements/885975/) — *Restaurant Dive* — A Restaurant365 report shows dine-in visits also broadly recovered as easing inflation brought more guests back through the door.
 
 ---
 
 ## Executive Summary
 
-Google launches a dedicated cyber AI model, safety scandals rock OpenAI and Anthropic, and bots officially outnumber humans online.
+OpenAI launches full-duplex video chat, Google debuts Gemini Helium, and Anthropic ships Rattle amid AI safety tensions.
 
 ## Top Stories
 
-- 🆕 **New** · 🔴 [Google Titanium: First Frontier AI Model Built for Cyber Defense](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/) — *TechCrunch AI* — Google's Titanium model was used to uncover zero-day vulnerabilities in critical systems, marking a new era of AI-powered offensive and defensive cybersecurity.
-- 🆕 **New** · 🔴 [Former Researchers Allege OpenAI and Anthropic Cut Safety Corners](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/) — *TechCrunch AI* — Sworn statements from ex-employees claim commercial pressure and financial incentives undermined both companies' ability to self-police AI safety.
-- 🆕 **New** · [Bots Now Outnumber Humans on the Internet](https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/) — *MIT Technology Review* — Cloudflare's annual data review confirms bots have crossed the majority threshold for the first time, making the web officially more machine than human.
-- 🆕 **New** · [Nvidia Scandal: Lutnick Grilled on Megaspeed Blacklist Delay](https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/) — *TechCrunch AI* — Commerce Secretary Lutnick faced a Senate Banking Committee hearing over why the department sat on four agencies' recommendations to blacklist Megaspeed.
-- 🆕 **New** · [Claude Opus 5.5 Blocks Questions About Huawei GPUs and Local Models](https://news.ycombinator.com/item?id=50933107) — *Hacker News* — Users report Claude's safeguards triggering unexpectedly on hardware and model-hosting queries, raising concerns about over-cautious content filtering.
-- 🆕 **New** · [Google Launches Gemini Titanium and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) — *Hacker News* — Google dropped two new models in one day: Titanium for cyber defense and Gemini Live Duplex 1 for real-time conversational AI.
-- 🆕 **New** · [Opensky: Open-Source Alternative to OpenAI Skydive Ships](https://github.com/saadkamal/opensky) — *Hacker News* — The community wasted no time building an open alternative to OpenAI's voice-driven computer control tool, Skydive.
-- 🆕 **New** · [AI Undermines Decades of Problem-Solving Research, Says fast.ai](https://www.fast.ai/posts/2026-12-09-problem-finding/) — *Hacker News* — fast.ai argues that AI is shifting the bottleneck from problem-solving to problem-finding, upending longstanding assumptions in education and research.
-- 🆕 **New** · [Allstate Has Been Under Near-Continuous AI-Powered Attack](https://www.allstate.com/serviceupdate) — *Hacker News* — The insurance giant says AI-driven attack tools have kept its systems under sustained assault, illustrating the real-world cost of weaponized AI.
-- 🆕 **New** · [Four States Sue AI Labs Over Safety Risks](https://www.therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks) — *The Rundown AI* — A multistate legal action targets major AI laboratories, escalating government pressure on the industry over public safety concerns.
-- 🆕 **New** · [Meta's Muse Now Generates Images and Video for Social Sharing](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/) — *TechCrunch AI* — Meta expanded its Muse agent with image and video generation that feeds directly into its family of social apps, just in time for the holidays.
-- 🆕 **New** · [GPT-6 Cyber Used to Probe NGINX HTTP/2 Vulnerability](https://openai.com/index/dynamic-weird-machine-programming) — *OpenAI Blog* — OpenAI used GPT-6 Cyber and dynamic weird machine programming to show that some NGINX flaws may be more reliably exploitable than previously believed.
-- 🆕 **New** · [10 Charts That Defined AI in 2026](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/) — *MIT Technology Review* — MIT Tech Review's annual data roundup covers AI-powered cyberattacks, math breakthroughs, self-improving models, and China's rapid catch-up.
-- 🆕 **New** · [An 80-Year-Old Built an AI Wisdom Playground—and HN Loved It](https://wisdomtable.ai/) — *Hacker News* — A self-described octogenarian launched an AI-powered site for exploring wisdom, earning nearly 400 upvotes and genuine community warmth.
-- 🆕 **New** · [Higgsfield's Playbook for Building a Fast-Growing AI Video Business](https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/) — *TechCrunch AI* — Higgsfield's co-founder details the product and go-to-market decisions fueling rapid growth in a fiercely competitive AI video space.
+- 🆕 **New** · 🔴 [GPT-Live-1.2 Brings Real-Time Two-Way Video to ChatGPT](https://openai.com/index/introducing-gpt-live-1-2) — *OpenAI Blog* — Full-duplex video lets ChatGPT see your surroundings through your camera and respond in real time while you're still speaking.
+- 🆕 **New** · 🔴 [Google Floats a New Gemini Helium Model](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) — *Hacker News* — Google's Gemini Helium is its latest model release, drawing over 500 Hacker News comments on launch day.
+- 🆕 **New** · [Anthropic Ships Rattle, a New Verified Language](https://github.com/anthropics/rattle) — *Hacker News* — Anthropic open-sourced Rattle, a formally verified programming language, sparking one of the day's biggest HN threads.
+- 📅 *Dec 17* · [Four States Sue AI Labs Over Safety Risks](https://www.therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks) — *The Rundown AI* — A multi-state lawsuit targets major AI laboratories, escalating legal pressure around AI safety accountability.
+- 🆕 **New** · [Anthropic Expands Safeguards on AI Research](https://www.anthropic.com/news/expanding-safeguards-ai-research) — *Hacker News* — Anthropic outlines new guardrails designed to slow the pace of its own frontier research as safety tensions rise.
+- 🆕 **New** · [Wall Street Bets Big on Anthropic Acceleration](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/) — *TechCrunch AI* — Investors project trillion-dollar revenues for Anthropic even as the company and regulators push to slow model development.
+- 🆕 **New** · [Three Bugs Found in Anthropic's Verified Rattle Parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) — *Hacker News* — Researchers uncovered three bugs in Anthropic's formally verified parser, raising pointed questions about verification guarantees.
+- 🆕 **New** · [OpenAI Tracks How Often Humans Catch Codex's Moves](https://openai.com/index/human-oversight-of-ai-research) — *OpenAI Blog* — OpenAI's new study measures whether researchers can actually identify decisions Codex makes autonomously during experiment design.
+- 🆕 **New** · [Benchmarks Are Lying — Here's the Receipt](https://hamel.dev/blog/posts/benchmarks/) — *Hacker News* — A sharp long-form breakdown of how AI benchmark results are routinely gamed, misrepresented, or misunderstood.
+- 🆕 **New** · [EFF Launches Browser Extension to Kill AI Search Summaries](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/) — *TechCrunch AI* — The digital-rights group also demands Google give all users a simple toggle to opt out of AI-generated search results.
+- 🆕 **New** · [Data Centers' Methane Problem Is Bigger Than You Think](https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/) — *MIT Technology Review* — Gas-powered data centers planned for Anthropic, Google, Meta, and OpenAI could substantially drive up methane emissions.
+- 🆕 **New** · [Apple Foundation Models Now Work Inside Wolfram Language](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659) — *Hacker News* — A community tutorial shows how to call Apple's on-device foundation models directly from Wolfram Language sessions.
+- 🆕 **New** · [OpenAI Builds an Intelligent UI Engine for ChatGPT](https://openai.com/index/how-we-built-intelligent-ui) — *OpenAI Blog* — A behind-the-scenes look at the server-side compiler and native renderers powering ChatGPT's new adaptive interface layer.
+- 🆕 **New** · [What's the Point of a Licence When AI Reads Everything?](https://news.ycombinator.com/item?id=50954030) — *Hacker News* — A lively Hacker News thread debates whether open-source licences retain any practical meaning in the age of AI training.
+- 📅 *Dec 18* · [Thinking Machines Debuts Real-Time AI Model in Preview](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/) — *TechCrunch AI* — Mira Murati's startup finally ships its long-promised real-time AI model, seven months after its first public demo.
 
 ## Deep Dives
 
-- 🆕 **New** · [AIDE: Agentic AI Designs Stretchable Electronics End-to-End](https://arxiv.org/abs/2612.25217) — *ArXiv cs.AI* — A multi-agent LLM framework autonomously runs a reasoning-simulation-optimization loop for inverse structural design, outperforming expert-designed solutions in stretchable electronics.
-- 🆕 **New** · [Self-Improving Rubric Agent Automates ML Paper Reproduction Scoring](https://arxiv.org/abs/2612.25198) — *ArXiv cs.AI* — Researchers show an agent can bootstrap its own rubric-generation quality from experience, reducing the human cost of evaluating long-horizon scientific workflows.
-- 🆕 **New** · [RSIGraph: LLM Planner Scales Graph Reasoning Recursively](https://arxiv.org/abs/2612.25152) — *ArXiv cs.AI* — RSIGraph uses recursive self-improvement and multi-agent divide-and-conquer to tackle graph algorithmic tasks that trip up standard LLMs at scale.
+- 🆕 **New** · [DAWG: Generate Transformer Layers From Scratch, Interactively](https://galatheus-labs.github.io/dawg/paper/tutorial.html) — *Hacker News* — An interactive paper walks through building transformer layers from first principles, letting readers manipulate the math live in the browser.
+- 🆕 **New** · [AI's Year in 10 Charts — What Actually Changed in 2026](https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/) — *MIT Technology Review* — MIT Tech Review's data-driven year-in-review maps AI's real-world impact across cyberattacks, scientific breakthroughs, and China's rare-earth leverage.
+- 📅 *Dec 9* · [Import AI 484: Semi-Autonomous AI Research Arrives](https://importai.substack.com/p/import-ai-484-semi-autonomous-ai) — *Import AI* — Jack Clark's latest newsletter covers semi-autonomous AI research pipelines, Google's cell-biology LLM, and a surprisingly human love letter written to an AI.
 
 ---
 
 ## Richard Seroter's Architecture Musings
 
-📅 *Dec 15* · first shown
+🆕 **New**
 
-**[Daily Reading List – December 16, 2026 (#929)](https://seroter.com)**
+**[Daily Reading List – December 18, 2026 (#931)](https://seroter.com)**
 
-_Post-deployment AI governance, security, and optimization—not initial development—now demand executive attention._
+_Google AI models accelerate rapidly; executives must reorganize teams and ensure systems remain AI-crawler-ready to capture agentic opportunities._
 
 ---
 
 ## ⚛️ Quantum Computing
 
-**Quantum computing is moving from lab benchmarks toward real-world applications through strategic partnerships, error-correction breakthroughs, and industry-specific use cases.**
+**Quantum computing is shifting from theoretical promise to practical threat: cryptography risk estimates are tightening, error correction is becoming verifiable, and quantum-classical hybrid systems are being deployed today.**
 
-- 🆕 **New** · 🔴 [Peter Shor joins QuSecure advisory board amid PQC race](https://thequantuminsider.com/2026/12/17/peter-shor-joins-qusecure-scientific-advisory-board/) — *The Quantum Insider* — The algorithm's creator advises on cryptographic vulnerabilities as companies accelerate post-quantum cryptography migration.
-- 🆕 **New** · [Megazone and Singularity Quantum build South Korea infrastructure](https://thequantuminsider.com/2026/12/17/megazone-cloud-singularity-quantum-computing-mou/) — *The Quantum Insider* — Joint partnership develops quantum processing and emulator systems targeting manufacturing, finance, and pharmaceutical pilots.
-- 🆕 **New** · [Moth's Go system puts quantum processors to the test](https://thequantuminsider.com/2026/12/17/ten-years-after-alphago-moth-turns-go-into-a-test-for-quantum-computers/) — *The Quantum Insider* — Quantum-assisted AI evaluates Go board influence using 81 qubits on Quantinuum and IBM hardware with 2.5% average deviation.
-- 📅 *Dec 3* · 🔴 [IBM quantum solves problem in 15 minutes, classical can't](https://www.sciencedaily.com/releases/2026/11/261123231244.htm) — *ScienceDaily Quantum* — With error-detection techniques confirming result accuracy, IBM demonstrates quantum advantage on extraordinarily complex calculations.
-- 📅 *Dec 3* · [Quantum computers too powerful to check—until now](https://www.sciencedaily.com/releases/2026/11/261115085557.htm) — *ScienceDaily Quantum* — New verification method establishes confidence in quantum results on 51-qubit systems with measurable error margins.
+- 🆕 **New** · 🔴 [Alice & Bob slashes RSA-2048 logical qubits to just 1,200](https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring/) — *The Quantum Insider* — New research sharply lowers the quantum resources needed to factor encryption keys, making cryptographic threats more concrete.
+- 🆕 **New** · [Quantum spin control succeeds in living human cells](https://thequantuminsider.com/2026/12/18/scientists-demonstrate-quantum-spin-control-inside-living-human-cells-at-room-temperature/) — *The Quantum Insider* — Room-temperature coherent control of electron spins opens the door to genetically encoded quantum sensors with biological applications.
+- 🆕 **New** · [Quantum Machines and Elevate open IBM testbed in Albuquerque](https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico/) — *The Quantum Insider* — An open-access testbed combining IBM hardware with advanced control systems lets startups and researchers experiment with quantum components.
+- 📅 *Dec 5* · 🔴 [IBM quantum solves problem beyond classical reach in 15 minutes](https://www.sciencedaily.com/releases/2026/11/261123231244.htm) — *ScienceDaily Quantum* — A novel error-detection technique lets scientists trust quantum results on problems classical computers cannot practically solve.
+- 📅 *Dec 5* · [Scientists verify quantum simulations too powerful to fact-check](https://www.sciencedaily.com/releases/2026/11/261115085557.htm) — *ScienceDaily Quantum* — A technique for measuring uncertainty and error margins lets researchers trust quantum results even when classical verification is impossible.
